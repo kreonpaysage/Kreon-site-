@@ -19,6 +19,23 @@ jobs:
               i=$((i+1))
             done < "$f"
           done
+      - name: Format Instagram 4:5
+        run: |
+          pip install -q pillow
+          python3 - <<'PY'
+          import glob,os
+          from PIL import Image
+          for p in glob.glob('social/*/[0-9]*.jpg'):
+              d,f=os.path.split(p); o=os.path.join(d,'ig-'+f)
+              if os.path.exists(o): continue
+              try: im=Image.open(p).convert('RGB')
+              except Exception: continue
+              w,h=im.size; W,H=1080,1350
+              s=min(W/w,H/h); r=im.resize((round(w*s),round(h*s)),Image.LANCZOS)
+              px=[im.getpixel((1,y)) for y in range(0,h,max(1,h//30))]+[im.getpixel((w-2,y)) for y in range(0,h,max(1,h//30))]
+              c=tuple(sorted(q[k] for q in px)[len(px)//2] for k in range(3))
+              bg=Image.new('RGB',(W,H),c); bg.paste(r,((W-r.width)//2,(H-r.height)//2)); bg.save(o,quality=92)
+          PY
       - name: Commit
         run: |
           git config user.name "kreon-bot"; git config user.email "bot@kreonpaysage.com"
