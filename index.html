@@ -1485,6 +1485,7 @@ body[data-page=home] .klaunch{display:none}
 .wlbar{position:relative;display:grid;gap:2px;margin:10px 0 14px;padding:12px 14px;border-radius:14px;background:#eef6e8;overflow:hidden}.wlbar span{font-size:.85rem;color:#4b5a4f}.wlbar i{position:absolute;left:0;bottom:0;height:4px;background:#285B42}
 .treso.trtest{outline:2px dashed #e0b44a;outline-offset:-2px}
 .trben{grid-column:1/-1;display:grid;gap:4px;padding:12px 14px;border-radius:14px;background:#f1f3ee}.trben.ok{background:#e4f2df}.trben>b{font-size:1.5rem}.trben small b{font-size:inherit}.trben small{line-height:1.45}
+.nh-probs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:18px}.nh-pb{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:22px;text-decoration:none;color:inherit;transition:transform .15s}.nh-pb:hover{transform:translateY(-2px)}.nh-pb b{font-size:1.08rem;line-height:1.3}.nh-pb span{opacity:.85;line-height:1.45}.nh-pb em{margin-top:auto;font-style:normal;font-weight:700;color:#2f6b3a}
 .pkgift{display:inline-block;margin:4px 0 14px;padding:8px 14px;border-radius:99px;background:#e4f2df;color:#23402f;font-weight:600}.pkm{margin:-6px 0 10px;font-size:.9rem;color:var(--muted)}.cocop{max-width:560px}
 .nh-offer{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:16px;padding:16px 18px;border-radius:20px;background:#e4f2df;color:#23402f}.nh-offer>div{display:grid;gap:2px}.nh-offer b{font-size:1.1rem}.nh-offer span,.nh-offer small{font-size:.85rem}
 
@@ -2062,6 +2063,18 @@ function kPost(col,data,cb){if(!window.KFORM){cb({ok:false});return}
     <a class="nh-card nh-glass" href="#procede"><small>Talus</small><b>Dès 3,20 € HT/m²</b><span>Mulch renforcé anti-érosion</span></a>
     <a class="nh-card nh-glass" href="#entretien"><small>Arrosage</small><b>Gardena connecté</b><span>Piloté depuis votre téléphone</span></a>
     <a class="nh-card nh-glass go" href="#devis" data-kchat><div><small>Lancement automne 2028</small><b>Liste d'attente · −10 %</b></div><span class="arr" aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<section class="nh-sec nh-prob" aria-labelledby="nh-prob">
+  <div class="nh-head"><h2 id="nh-prob">Votre problème, <b>notre solution.</b></h2><p>Choisissez ce qui ressemble à votre jardin : on vous donne une première estimation en une minute.</p></div>
+  <div class="nh-probs">
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:neuf"><b>« Maison neuve, terrain nu : terre, cailloux, boue partout. »</b><span>Préparation du terrain et gazon hydroensemencé : du terrain brut à la pelouse, clé en main.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:jaunit"><b>« Ma pelouse jaunit et se pèle chaque été. »</b><span>Un mélange méditerranéen qui tient la chaleur, et un arrosage automatique réglé au plus juste.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:ravine"><b>« Mon talus ravine à chaque orage. »</b><span>Hydroensemencement talus, et filet coco sur les fortes pentes : la terre tient, l'herbe s'installe.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:corvee"><b>« Arroser à la main, c'est une corvée et la facture d'eau grimpe. »</b><span>Arrosage automatique Gardena, piloté depuis votre téléphone, avec le plan des zones remis en fin de chantier.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:rouleaux"><b>« Le gazon en rouleaux, c'est trop cher pour ma surface. »</b><span>L'hydroensemencement, dès 2,50 € HT/m² : une pelouse dense, sans joints entre les rouleaux.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:travaux"><b>« Mon jardin est abîmé après les travaux. »</b><span>Piscine, extension, réseaux : on reprend le sol, on resème, et le jardin reverdit en quelques semaines.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
   </div>
 </section>
 
@@ -6788,9 +6801,11 @@ function field(ph,type,cb,opt){sc();inp.innerHTML='<form class="kc-f"><label cla
 
 function measure(cb,back){if(!window.kMap){back();return}
   window.kMap(function(m2){if(m2>0){me('📐 '+new Intl.NumberFormat('fr-FR').format(m2)+' m² mesurés sur la carte');cb(m2)}else back()})}
-function start(pro){log.innerHTML='';inp.innerHTML='';S={};
+var PB={neuf:['gazon','Terrain nu après construction'],jaunit:['gazon','Pelouse qui jaunit l\'été'],ravine:['talus','Talus qui ravine'],corvee:['arro','Arrosage à la main, facture d\'eau'],rouleaux:['gazon','Gazon en rouleaux trop cher'],travaux:['gazon','Jardin abîmé après travaux']};
+function start(pro){log.innerHTML='';inp.innerHTML='';S={};var pb=typeof pro==='string'&&pro.indexOf('p:')===0?PB[pro.slice(2)]:null;if(pb)pro=false;
   bot('Bonjour 👋 Je suis l\'assistant de KREON. En quelques questions, je vous donne une <b>première estimation</b> et je vous inscris sur la <b>liste d\'attente</b> : les chantiers démarrent à l\'<b>automne 2028</b>, et les 20 premiers inscrits ont <b>−10 %</b> sur leur premier chantier, jusqu\'à 300 € HT.',function(){
     if(pro===true)return proStart();
+    if(pb){S.type=pb[0];S.typeL=({gazon:'Pelouse / gazon',talus:'Talus en pente',arro:'Arrosage automatique seul'})[pb[0]];S.probL=pb[1];me(pb[1]);return q2()}
     bot('Quel est votre projet ?',function(){
     chips([['Pelouse / gazon','gazon'],['Talus en pente','talus'],['Prairie fleurie','prairie'],['Arrosage automatique seul','arro'],['Je suis un professionnel','pro']],function(v,l){if(v==='pro')return proStart();S.type=v;S.typeL=l;q2()})})})}
 function q2(){bot('Quelle surface environ ?',function(){chips([['📐 Mesurer sur la carte','map'],['Moins de 100 m²',[50,100]],['100 à 300 m²',[100,300]],['300 à 600 m²',[300,600]],['600 à 1 500 m²',[600,1500]],['Plus de 1 500 m²',[1500,3000]],['Je ne sais pas',null]],function(v,l){
@@ -6834,18 +6849,18 @@ function contact(){bot('Pour vous inscrire sur la liste d\'attente, comment vous
       bot('Et votre e-mail (facultatif) ?',function(){field('vous@exemple.fr','email',function(v){S.mail=v;send()},{ac:'email',optional:true,check:function(v){return !v||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)},err:'E-mail invalide, ou laissez vide'})})},{ac:'tel',mode:'tel',check:function(v){return v.replace(/\D/g,'').length>=10},err:'10 chiffres, ex. 06 12 34 56 78'})})},{ac:'name'})})}
 function send(){
   var parts=S.nom.split(/\s+/),pre=parts.shift()||'',nom=parts.join(' ');
-  var recap='LISTE D\'ATTENTE · lancement automne 2028 (−10 % jusqu\'à 300 € HT pour les 20 premiers inscrits)\nDemande via l\'assistant devis du site\n- Projet : '+(S.pro?'Professionnel · '+S.ptypeL:S.typeL)+'\n'+(S.soc?'- Société : '+S.soc+'\n':'')+'- Surface : '+S.surfL+'\n'+(S.prepL?'- Terrain prêt : '+S.prepL+'\n':'')+(S.cocoL?'- Pente forte / ravinement : '+S.cocoL+(S.coco===true?' (filet coco inclus dans l\'estimation)':'')+'\n':'')+(S.arroL?'- Arrosage automatique : '+S.arroL+(S.arro===true?' (Pack Sérénité 1re année offerte)':'')+'\n':'')+'- Code postal : '+S.cp+'\n- Estimation affichée au client : '+S.est;
+  var recap='LISTE D\'ATTENTE · lancement automne 2028 (−10 % jusqu\'à 300 € HT pour les 20 premiers inscrits)\nDemande via l\'assistant devis du site\n- Projet : '+(S.pro?'Professionnel · '+S.ptypeL:S.typeL)+'\n'+(S.soc?'- Société : '+S.soc+'\n':'')+'- Surface : '+S.surfL+'\n'+(S.prepL?'- Terrain prêt : '+S.prepL+'\n':'')+(S.probL?'- Problème : '+S.probL+'\n':'')+(S.cocoL?'- Pente forte / ravinement : '+S.cocoL+(S.coco===true?' (filet coco inclus dans l\'estimation)':'')+'\n':'')+(S.arroL?'- Arrosage automatique : '+S.arroL+(S.arro===true?' (Pack Sérénité 1re année offerte)':'')+'\n':'')+'- Code postal : '+S.cp+'\n- Estimation affichée au client : '+S.est;
   var data={kind:'devis',express:true,source:'assistant',attente:true,listeAttente:'2028',profil:S.pro?'Professionnel':'Particulier',createdAt:new Date().toISOString(),statut:'nouvelle',prenom:pre,nom:nom,societe:S.soc||'',tel:S.tel,mail:S.mail||'',adresse:'',cp:S.cp,commune:(S.zo&&S.zo.commune)||'',zone:S.zo?S.zo.z:0,km:S.zo?S.zo.km:null,alerte:!!(S.zo&&S.zo.z===3),slot:null,slotStatut:null,surface:S.surf?String(Math.round((S.surf[0]+S.surf[1])/2)):'',recap:recap};
   bot('J\'enregistre votre inscription…',function(){
     var done=function(r){bot(r&&r.ok?'✅ <b>C\'est noté, merci '+e(pre)+' !</b> Vous êtes sur la liste d\'attente. Valentin vous recontacte avant l\'ouverture des chantiers (automne 2028) pour fixer la visite et le métré.':'⚠️ L\'envoi n\'a pas abouti. Réessayez dans un instant, ou écrivez à <a href="mailto:valentin@kreonpaysage.com">valentin@kreonpaysage.com</a>.',function(){
       inp.innerHTML='<div class="kc-chips"><button type="button" data-kc="restart">Nouvelle estimation</button><button type="button" data-kc="close">Fermer</button></div>';sc()})};
     if(window.kSend)kSend(data,done);else done({ok:false})})}
-function open(pro){box.hidden=false;document.getElementById('kfab').hidden=true;if(!log.children.length||pro===true)start(pro);setTimeout(function(){var b=box.querySelector('button,input');if(b)try{b.focus({preventScroll:true})}catch(x){}},80)}
+function open(pro){box.hidden=false;document.getElementById('kfab').hidden=true;if(!log.children.length||pro===true||(typeof pro==='string'&&pro.indexOf('p:')===0))start(pro);setTimeout(function(){var b=box.querySelector('button,input');if(b)try{b.focus({preventScroll:true})}catch(x){}},80)}
 function close(){box.hidden=true;document.getElementById('kfab').hidden=false}
 window.kOpenChat=open;
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-kchat],[data-kc],a[href="#devis"],a[href="#devis-pro"],a[href="#devis-part"],a[href="#visite"]');if(!t)return;
   if(t.closest('#admin'))return;
-  if(t.hasAttribute('data-kchat')||t.tagName==='A'){ev.preventDefault();open(t.getAttribute('data-kchat')==='pro'||t.getAttribute('href')==='#devis-pro');return}
+  if(t.hasAttribute('data-kchat')||t.tagName==='A'){ev.preventDefault();var dk=t.getAttribute('data-kchat')||'';if(dk.indexOf('p:')===0){open(dk);return}open(dk==='pro'||t.getAttribute('href')==='#devis-pro');return}
   var a=t.getAttribute('data-kc');if(a==='close')close();if(a==='restart')start()});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!box.hidden)close()});
 if(window.kPendingChat){var pp=window.kPendingChat;window.kPendingChat=null;open(pp==='pro')}
