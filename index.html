@@ -1262,9 +1262,9 @@ body[data-page=home] .final.full{display:none}
 .nh-btn.light{background:#fff;color:var(--green)}.nh-btn.light .arr{background:var(--green);color:#fff}
 .nh-ambi{font-size:.72rem;color:#3c463f;opacity:.8}
 .nh-side{position:absolute;right:28px;top:50%;transform:translateY(-50%);display:grid;gap:6px;text-align:right;font-size:.74rem;font-weight:600;letter-spacing:.18em;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35);border-right:2px solid rgba(255,255,255,.7);padding-right:12px}
-.nh-cards{display:grid;grid-template-columns:repeat(3,1fr) 1.1fr;gap:14px}
+.nh-cards{display:grid;grid-template-columns:repeat(4,1fr) 1.1fr;gap:14px}
 .nh-card{border-radius:24px;padding:18px 20px;display:grid;gap:4px;align-content:start;text-decoration:none;min-width:0;transition:transform .2s}
-.nh-card:hover{transform:translateY(-3px)}
+.nh-card:hover{transform:translateY(-3px)}.nh-look{display:inline-block;margin:0 0 10px;padding:8px 16px;border-radius:999px;font-weight:700;font-size:1rem}.nh-svc .nh-card:not(.go) small{opacity:.9;color:#2f6b3a;letter-spacing:.06em}
 .nh-card small{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
 .nh-card b{font-family:var(--f-display);font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
 .nh-card span{font-size:.9rem;opacity:.85}
@@ -1308,7 +1308,7 @@ body[data-page=home] .final.full{display:none}
   .nh-hero::after{height:330px}
   .nh-panel{margin-top:230px;padding:22px 20px 18px}
   .nh-panel h1{font-size:2.5rem}
-  .nh-cards{grid-template-columns:repeat(4,78%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;scrollbar-width:none}
+  .nh-cards{grid-template-columns:1fr 1fr;overflow:visible;gap:10px}.nh-cards .nh-card{padding:14px 15px}.nh-cards .nh-card b{font-size:.98rem;line-height:1.2}.nh-lead,.nh-ambi,.nh-cta .ghost{display:none}.nh-cards .nh-card span{font-size:.82rem}.nh-cards .nh-card.go{grid-column:1/-1}
   .nh-card{scroll-snap-align:start}
   .nh-steps,.nh-bento{grid-template-columns:1fr}
   .nh-tile.photo{grid-row:auto;min-height:300px}
@@ -2058,16 +2058,20 @@ function kPost(col,data,cb){if(!window.KFORM){cb({ok:false});return}
     <p class="nh-ambi">Visuels d'ambiance · nos premières réalisations arrivent bientôt</p>
   </div>
   <div class="nh-side" aria-hidden="true"><span>SEMER</span><span>PROTÉGER</span><span>FIXER</span></div>
-  <div class="nh-cards">
-    <a class="nh-card nh-glass" href="#procede"><small>Gazon</small><b>Dès 2,50 € HT/m²</b><span>Rustique Méditerranée</span></a>
-    <a class="nh-card nh-glass" href="#procede"><small>Talus</small><b>Dès 3,20 € HT/m²</b><span>Mulch renforcé anti-érosion</span></a>
-    <a class="nh-card nh-glass" href="#entretien"><small>Arrosage</small><b>Gardena connecté</b><span>Piloté depuis votre téléphone</span></a>
+  <div class="nh-svcwrap">
+  <p class="nh-look nh-glass">Vous recherchez&nbsp;:</p>
+  <div class="nh-cards nh-svc">
+    <a class="nh-card nh-glass" href="#devis" data-kchat="p:svc_hydro"><b>Hydro&shy;ensemencement</b><span>Gazon, talus, prairie fleurie</span><small>Dès 2,50 € HT/m²</small></a>
+    <a class="nh-card nh-glass" href="#devis" data-kchat="p:allee"><b>Allée en gravier stabilisé</b><span>Ni béton, ni goudron</span><small>Dès 40 € HT/m²</small></a>
+    <a class="nh-card nh-glass" href="#devis" data-kchat="p:corvee"><b>Arrosage automatique</b><span>Gardena, piloté depuis votre téléphone</span><small>Sur devis</small></a>
+    <a class="nh-card nh-glass" href="#devis" data-kchat="p:neuf"><b>Préparation du terrain</b><span>Terrassement, nivellement, terrain nu</span><small>Clé en main</small></a>
     <a class="nh-card nh-glass go" href="#devis" data-kchat><div><small>Lancement automne 2028</small><b>Liste d'attente · −10 %</b></div><span class="arr" aria-hidden="true">↗</span></a>
+  </div>
   </div>
 </section>
 
 <section class="nh-sec nh-prob" aria-labelledby="nh-prob">
-  <div class="nh-head"><h2 id="nh-prob">Votre problème, <b>notre solution.</b></h2><p>Choisissez ce qui ressemble à votre jardin : on vous donne une première estimation en une minute.</p></div>
+  <div class="nh-head"><h2 id="nh-prob">Un problème&nbsp;? <b>Une solution.</b></h2><p>Chez KREON, on s'occupe de tout : du terrain brut à la pelouse, de l'allée à l'arrosage, avec un seul interlocuteur. Choisissez ce qui ressemble à votre jardin : première estimation en une minute.</p></div>
   <div class="nh-probs">
     <a class="nh-pb nh-glass" href="#devis" data-kchat="p:neuf"><b>« Maison neuve, terrain nu : terre, cailloux, boue partout. »</b><span>Préparation du terrain et gazon hydroensemencé : du terrain brut à la pelouse, clé en main.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
     <a class="nh-pb nh-glass" href="#devis" data-kchat="p:jaunit"><b>« Ma pelouse jaunit et se pèle chaque été. »</b><span>Un mélange méditerranéen qui tient la chaleur, et un arrosage automatique réglé au plus juste.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
@@ -6809,7 +6813,7 @@ function field(ph,type,cb,opt){sc();inp.innerHTML='<form class="kc-f"><label cla
 
 function measure(cb,back){if(!window.kMap){back();return}
   window.kMap(function(m2){if(m2>0){me('📐 '+new Intl.NumberFormat('fr-FR').format(m2)+' m² mesurés sur la carte');cb(m2)}else back()})}
-var PB={neuf:['gazon','Terrain nu après construction'],jaunit:['gazon','Pelouse qui jaunit l\'été'],ravine:['talus','Talus qui ravine'],corvee:['arro','Arrosage à la main, facture d\'eau'],rouleaux:['gazon','Gazon en rouleaux trop cher'],travaux:['gazon','Jardin abîmé après travaux'],allee:['allee','Allée sans béton ni goudron']};
+var PB={neuf:['gazon','Terrain nu après construction'],jaunit:['gazon','Pelouse qui jaunit l\'été'],ravine:['talus','Talus qui ravine'],corvee:['arro','Arrosage à la main, facture d\'eau'],rouleaux:['gazon','Gazon en rouleaux trop cher'],travaux:['gazon','Jardin abîmé après travaux'],allee:['allee','Allée sans béton ni goudron'],svc_hydro:['gazon','Hydroensemencement']};
 function start(pro){log.innerHTML='';inp.innerHTML='';S={};var pb=typeof pro==='string'&&pro.indexOf('p:')===0?PB[pro.slice(2)]:null;if(pb)pro=false;
   bot('Bonjour 👋 Je suis l\'assistant de KREON. En quelques questions, je vous donne une <b>première estimation</b> et je vous inscris sur la <b>liste d\'attente</b> : les chantiers démarrent à l\'<b>automne 2028</b>, et les 20 premiers inscrits ont <b>−10 %</b> sur leur premier chantier, jusqu\'à 300 € HT.',function(){
     if(pro===true)return proStart();
