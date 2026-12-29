@@ -1999,7 +1999,7 @@ html.plcap .plexit{display:block;margin:6px auto 24px;max-width:300px}
 
 
 </style>
-<script>window.KPRIX={gazon:2.5,talus:3.2,prairie:2.8,arro:8,terr:6.5,min:850,minComplet:1200,coco:8,prep:3.5,diff:1.25,sable:1.6,alim:21,goutte:9.5,sursemis:1.4,sursemisMin:350,pack:{ess:290,ser:420,pre:540},gs:[[5000,2.20],[2000,2.50],[500,3.00],[0,3.50]],plancher:2.2};</script>
+<script>window.KPRIX={gazon:2.5,talus:3.2,prairie:2.8,arro:8,terr:6.5,min:850,minComplet:1200,coco:8,prep:3.5,diff:1.25,sable:1.6,alim:21,goutte:9.5,sursemis:1.4,sursemisMin:350,allee:50,alleeP:40,alleeMin:1500,pack:{ess:290,ser:420,pre:540},gs:[[5000,2.20],[2000,2.50],[500,3.00],[0,3.50]],plancher:2.2};</script>
 <script>
 window.KFORM='https://script.google.com/macros/s/AKfycbzwjiOyv-7-l-OjgkHdhv3IeTfi1eJvkJKQ8SDU--WwC5A6hcLnL6TSrO8PZEfgjmsc3A/exec';
 (function(){if(!(window.claude&&window.claude.use))document.documentElement.classList.add('kpub')})();
@@ -2074,6 +2074,7 @@ function kPost(col,data,cb){if(!window.KFORM){cb({ok:false});return}
     <a class="nh-pb nh-glass" href="#devis" data-kchat="p:ravine"><b>« Mon talus ravine à chaque orage. »</b><span>Hydroensemencement talus, et filet coco sur les fortes pentes : la terre tient, l'herbe s'installe.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
     <a class="nh-pb nh-glass" href="#devis" data-kchat="p:corvee"><b>« Arroser à la main, c'est une corvée et la facture d'eau grimpe. »</b><span>Arrosage automatique Gardena, piloté depuis votre téléphone, avec le plan des zones remis en fin de chantier.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
     <a class="nh-pb nh-glass" href="#devis" data-kchat="p:rouleaux"><b>« Le gazon en rouleaux, c'est trop cher pour ma surface. »</b><span>L'hydroensemencement, dès 2,50 € HT/m² : une pelouse dense, sans joints entre les rouleaux.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
+    <a class="nh-pb nh-glass" href="#devis" data-kchat="p:allee"><b>« Mon allée en gravier part en ornières, mais je ne veux ni béton ni goudron. »</b><span>Allée en gravier stabilisé sur dalles alvéolaires : carrossable, drainante, et l'arrosage passe dessous avant la pose.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
     <a class="nh-pb nh-glass" href="#devis" data-kchat="p:travaux"><b>« Mon jardin est abîmé après les travaux. »</b><span>Piscine, extension, réseaux : on reprend le sol, on resème, et le jardin reverdit en quelques semaines.</span><em>Estimer mon projet <span aria-hidden="true">→</span></em></a>
   </div>
 </section>
@@ -2126,7 +2127,7 @@ function kPost(col,data,cb){if(!window.KFORM){cb({ok:false});return}
         <a class="btn" href="#devis">Demander un devis</a>
         <a class="btn ghost" href="#visite">Réserver une visite</a>
       </div>
-      <ul class="hchips"><li>Terrassement</li><li>Arrosage connecté</li><li>Hydroensemencement</li></ul>
+      <ul class="hchips"><li>Terrassement</li><li>Allées en gravier stabilisé</li><li>Arrosage connecté</li><li>Hydroensemencement</li></ul>
       <a class="carnet" href="#devis" id="hcarnet"><i></i><span>Liste d'attente · chantiers dès l'automne 2028</span></a>
     </div>
     
@@ -2161,6 +2162,13 @@ function kPost(col,data,cb){if(!window.KFORM){cb({ok:false});return}
         <p>Secteurs, électrovannes et programmateur connecté. Le client pilote depuis son téléphone : la levée est sécurisée, sans corvée.</p>
         <ul><li>Levée du gazon sécurisée</li><li>Zéro corvée d'arrosage</li></ul>
         <p class="price">Dès 6,50 € HT / m² · devis gratuit</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M7 4.5l3 1.75v3.5L7 11.5 4 9.75v-3.5z"/><path d="M13 4.5l3 1.75v3.5l-3 1.75-3-1.75"/><path d="M10 9.75v3.5L13 15l3-1.75v-3.5"/><path d="M4 9.75v3.5L7 15l3-1.75"/><path d="M3 20h18"/></svg></div>
+        <h3>Allée en gravier stabilisé</h3>
+        <p>Ni béton, ni goudron : décaissement, grave compactée, dalles alvéolaires et gravier. Le gravier ne bouge plus, l'eau de pluie s'infiltre et les voitures passent.</p>
+        <ul><li>Carrossable et drainant</li><li>Fourreaux d'arrosage posés dessous avant l'allée</li></ul>
+        <p class="price">Dès 40 € HT / m² · devis gratuit</p><p class="fminnote">Carrossable dès <span class="fminv">50 € HT/m²</span> · −5 % avec l'offre complète</p>
       </article>
     </div>
     <div class="pack">
@@ -5755,7 +5763,7 @@ var BAR0={
  tv:{pv:60,achat:1,regl:1},
  arro:{pv:6.5,mat:1,rend:1,prog:1},
  bordA:{pv:38,mat:1,rend:1},bordB:{pv:26,mat:1,rend:1},
- goutte:{pv:9.5,mat:1,rend:1},coco:{pv:8,mat:1,rend:1},prep:{pv:3.5,mat:1,rend:1},diff:{pv:1.25,mat:1,rend:1},sable:{pv:1.6,mat:1,rend:1},sursemis:{pv:1.4,mat:1,rend:1},pack:{ess:290,ser:420,pre:540,h:{ess:1,ser:1,pre:1},km:1},alim:{pv:21,mat:1,rend:1},
+ goutte:{pv:9.5,mat:1,rend:1},coco:{pv:8,mat:1,rend:1},prep:{pv:3.5,mat:1,rend:1},diff:{pv:1.25,mat:1,rend:1},sable:{pv:1.6,mat:1,rend:1},sursemis:{pv:1.4,mat:1,rend:1},allee:{pv:50,mat:1,rend:1},alleeP:{pv:40,mat:1,rend:1},fourreau:{pv:8,mat:1,rend:1},pack:{ess:290,ser:420,pre:540,h:{ess:1,ser:1,pre:1},km:1},alim:{pv:21,mat:1,rend:1},
  depl:{kmPL:1,vitesse:1,pers:1,z3km:1.10,z3h:1,nuitPV:110,nuitCout:1},
  seuil:{ok:35,bas:25},num:0,forfaitMin:850,
  fixes:{jours:120,lignes:[{n:'',v:0},{n:'',v:0},{n:'',v:0},{n:'',v:0},{n:'',v:0},{n:'',v:0},{n:'',v:0}]},
@@ -5771,9 +5779,9 @@ var POSTES=[
  ['terr','Terrassement de finition : décapage, nivellement, réglage','m²'],['evac','Évacuation des terres en centre agréé (ISDI), bordereau fourni','m³'],
  ['tv','Apport de terre végétale de premier choix, fournie et régalée','m³'],['arro','Arrosage automatique connecté : réseau, électrovannes, programmateur Wi-Fi, réglages','m²'],
  ['goutte','Goutte-à-goutte massifs et haies : tube goutteur, raccords, raccordement sur électrovanne','ml'],['alim','Tranchée d\'alimentation depuis le point d\'eau : tranchée, tube PE Ø32, grillage avertisseur, remblai','ml'],
- ['prep','Préparation complète du terrain : dégagement et évacuation des déchets verts, travail du sol en profondeur (pierres et herbes enfouies), nivellement et roulage','m²'],['diff','Supplément terrain difficile : friche dense, ronces ou fort dénivelé','m²'],['sable','Amendement sableux 0/4 pour sol argileux, fourni, étalé et incorporé (prix par cm d\'épaisseur et par m²)','m²·cm'],['sursemis','Sur-semis d\'automne des zones clairsemées (minimum 350 € HT)','m²'],['coco','Filet coco anti-érosion biodégradable 700 g/m², fourni, agrafé et posé','m²'],['pack_ess','Pack Sérénité Arrosage · Essentiel (mise en route + purge hivernale), 1 an','an'],['pack_ser','Pack Sérénité Arrosage · Sérénité (+ visite d\'été, réglages restrictions d\'eau), 1 an','an'],['pack_pre','Pack Sérénité Arrosage · Premium (+ surveillance à distance, dépannage 48 h, regarnissage), 1 an','an'],['bordA','Bordures acier posées','ml'],['bordB','Bordures béton posées','ml'],['libre','Ligne libre','u']];
+ ['prep','Préparation complète du terrain : dégagement et évacuation des déchets verts, travail du sol en profondeur (pierres et herbes enfouies), nivellement et roulage','m²'],['diff','Supplément terrain difficile : friche dense, ronces ou fort dénivelé','m²'],['sable','Amendement sableux 0/4 pour sol argileux, fourni, étalé et incorporé (prix par cm d\'épaisseur et par m²)','m²·cm'],['sursemis','Sur-semis d\'automne des zones clairsemées (minimum 350 € HT)','m²'],['allee','Allée en gravier stabilisé carrossable : décaissement 20 cm, évacuation, grave compactée, géotextile, dalles alvéolaires, gravier décoratif (minimum 1 500 € HT)','m²'],['alleeP','Allée piétonne en gravier stabilisé : décaissement, grave compactée, dalles alvéolaires, gravier décoratif','m²'],['fourreau','Fourreau sous allée pour le réseau d\'arrosage (2 gaines, avant la pose de l\'allée)','ml'],['coco','Filet coco anti-érosion biodégradable 700 g/m², fourni, agrafé et posé','m²'],['pack_ess','Pack Sérénité Arrosage · Essentiel (mise en route + purge hivernale), 1 an','an'],['pack_ser','Pack Sérénité Arrosage · Sérénité (+ visite d\'été, réglages restrictions d\'eau), 1 an','an'],['pack_pre','Pack Sérénité Arrosage · Premium (+ surveillance à distance, dépannage 48 h, regarnissage), 1 an','an'],['bordA','Bordures acier posées','ml'],['bordB','Bordures béton posées','ml'],['libre','Ligne libre','u']];
 function pdef(k){return POSTES.filter(function(p){return p[0]===k})[0]}
-function pvDef(k){var B=BAR;if(/^hydro_/.test(k))return B.hydro.pv[k.slice(6)];return ({terr:B.terr.pv,evac:B.evac.pv,tv:B.tv.pv,arro:B.arro.pv,goutte:B.goutte.pv,alim:B.alim.pv,coco:(B.coco||BAR0.coco).pv,prep:(B.prep||BAR0.prep).pv,diff:(B.diff||BAR0.diff).pv,sable:(B.sable||BAR0.sable).pv,sursemis:(B.sursemis||BAR0.sursemis).pv,pack_ess:(B.pack||BAR0.pack).ess,pack_ser:(B.pack||BAR0.pack).ser,pack_pre:(B.pack||BAR0.pack).pre,bordA:B.bordA.pv,bordB:B.bordB.pv,libre:0})[k]}
+function pvDef(k){var B=BAR;if(/^hydro_/.test(k))return B.hydro.pv[k.slice(6)];return ({terr:B.terr.pv,evac:B.evac.pv,tv:B.tv.pv,arro:B.arro.pv,goutte:B.goutte.pv,alim:B.alim.pv,coco:(B.coco||BAR0.coco).pv,prep:(B.prep||BAR0.prep).pv,diff:(B.diff||BAR0.diff).pv,sable:(B.sable||BAR0.sable).pv,sursemis:(B.sursemis||BAR0.sursemis).pv,allee:(B.allee||BAR0.allee).pv,alleeP:(B.alleeP||BAR0.alleeP).pv,fourreau:(B.fourreau||BAR0.fourreau).pv,pack_ess:(B.pack||BAR0.pack).ess,pack_ser:(B.pack||BAR0.pack).ser,pack_pre:(B.pack||BAR0.pack).pre,bordA:B.bordA.pv,bordB:B.bordB.pv,libre:0})[k]}
 
 var __REN=false;
 function coutLigne(l){var B=BAR,q=+l.q||0,k=l.k,j=0,c=0,RX=__REN?2:1,RJ=__REN?(+B.renfort||300):0;
@@ -6785,7 +6793,7 @@ route();
 <script>
 
 (function(){
-var K=window.KPRIX,P={gazon:K.gazon,talus:K.talus,prairie:K.prairie,arro:K.arro,terr:K.terr},MIN=K.min;
+var K=window.KPRIX,P={gazon:K.gazon,talus:K.talus,prairie:K.prairie,arro:K.arro,terr:K.terr,allee:K.allee||50},MIN=K.min;
 var S={},busy=false,box=document.getElementById('kchat'),log=document.getElementById('kc-log'),inp=document.getElementById('kc-in');
 function e(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function eur(n){return new Intl.NumberFormat('fr-FR').format(Math.round(n/10)*10)+' €'}
@@ -6801,17 +6809,17 @@ function field(ph,type,cb,opt){sc();inp.innerHTML='<form class="kc-f"><label cla
 
 function measure(cb,back){if(!window.kMap){back();return}
   window.kMap(function(m2){if(m2>0){me('📐 '+new Intl.NumberFormat('fr-FR').format(m2)+' m² mesurés sur la carte');cb(m2)}else back()})}
-var PB={neuf:['gazon','Terrain nu après construction'],jaunit:['gazon','Pelouse qui jaunit l\'été'],ravine:['talus','Talus qui ravine'],corvee:['arro','Arrosage à la main, facture d\'eau'],rouleaux:['gazon','Gazon en rouleaux trop cher'],travaux:['gazon','Jardin abîmé après travaux']};
+var PB={neuf:['gazon','Terrain nu après construction'],jaunit:['gazon','Pelouse qui jaunit l\'été'],ravine:['talus','Talus qui ravine'],corvee:['arro','Arrosage à la main, facture d\'eau'],rouleaux:['gazon','Gazon en rouleaux trop cher'],travaux:['gazon','Jardin abîmé après travaux'],allee:['allee','Allée sans béton ni goudron']};
 function start(pro){log.innerHTML='';inp.innerHTML='';S={};var pb=typeof pro==='string'&&pro.indexOf('p:')===0?PB[pro.slice(2)]:null;if(pb)pro=false;
   bot('Bonjour 👋 Je suis l\'assistant de KREON. En quelques questions, je vous donne une <b>première estimation</b> et je vous inscris sur la <b>liste d\'attente</b> : les chantiers démarrent à l\'<b>automne 2028</b>, et les 20 premiers inscrits ont <b>−10 %</b> sur leur premier chantier, jusqu\'à 300 € HT.',function(){
     if(pro===true)return proStart();
-    if(pb){S.type=pb[0];S.typeL=({gazon:'Pelouse / gazon',talus:'Talus en pente',arro:'Arrosage automatique seul'})[pb[0]];S.probL=pb[1];me(pb[1]);return q2()}
+    if(pb){S.type=pb[0];S.typeL=({gazon:'Pelouse / gazon',talus:'Talus en pente',arro:'Arrosage automatique seul',allee:'Allée en gravier stabilisé'})[pb[0]];S.probL=pb[1];me(pb[1]);return q2()}
     bot('Quel est votre projet ?',function(){
-    chips([['Pelouse / gazon','gazon'],['Talus en pente','talus'],['Prairie fleurie','prairie'],['Arrosage automatique seul','arro'],['Je suis un professionnel','pro']],function(v,l){if(v==='pro')return proStart();S.type=v;S.typeL=l;q2()})})})}
+    chips([['Pelouse / gazon','gazon'],['Talus en pente','talus'],['Prairie fleurie','prairie'],['Arrosage automatique seul','arro'],['Allée en gravier stabilisé','allee'],['Je suis un professionnel','pro']],function(v,l){if(v==='pro')return proStart();S.type=v;S.typeL=l;q2()})})})}
 function q2(){bot('Quelle surface environ ?',function(){chips([['📐 Mesurer sur la carte','map'],['Moins de 100 m²',[50,100]],['100 à 300 m²',[100,300]],['300 à 600 m²',[300,600]],['600 à 1 500 m²',[600,1500]],['Plus de 1 500 m²',[1500,3000]],['Je ne sais pas',null]],function(v,l){
   if(v==='map')return measure(function(m2){S.surf=[m2,m2];S.surfL=m2+' m² (mesurés sur la carte)';q3()},q2);
   S.surf=v;S.surfL=l;q3()})})}
-function q3(){if(S.type==='arro'){S.arro=true;return q4()}
+function q3(){if(S.type==='arro'){S.arro=true;return q4()}if(S.type==='allee')return q4();
   if(S.type==='talus'&&S.coco===undefined)return bot('La pente est-elle très forte, ou la terre ravine-t-elle déjà ?',function(){chips([['Oui, très pentu ou ça ravine',true],['Non, pente normale',false],['Je ne sais pas','?']],function(v,l){S.coco=v;S.cocoL=l;q3()})});
   bot('Le terrain est-il prêt à semer ?',function(){chips([['Oui, terre propre et nivelée',false],['Non, à préparer (cailloux, herbes, nivellement)',true],['Je ne sais pas','?']],function(v,l){S.prep=v;S.prepL=l;
     bot('Voulez-vous aussi un arrosage automatique connecté ?',function(){chips([['Oui',true],['Non',false],['Peut-être','?']],function(v,l){S.arro=v;S.arroL=l;q4()})})})})}
@@ -6821,8 +6829,8 @@ function q4(){askCp(estimate)}
 function estimate(zt){
   var pu=S.type==='arro'?0:P[S.type];if(S.arro===true)pu+=P.arro;if(S.prep===true)pu+=K.prep;if(S.coco===true)pu+=K.coco;
   var txt;
-  if(S.surf&&pu){var lo=Math.max(MIN,S.surf[0]*pu),hi=Math.max(MIN,S.surf[1]*pu*1.1);S.est=eur(lo)+' à '+eur(hi)+' HT';
-    txt='Pour <b>'+e(S.typeL.toLowerCase())+'</b>'+(S.arro===true&&S.type!=='arro'?' + arrosage':'')+(S.prep===true?' + préparation':'')+(S.coco===true?' + filet coco anti-érosion':'')+' sur '+e(S.surfL)+' :<div class="kc-est">'+S.est+'</div><small>Estimation indicative, hors déplacement'+(S.zo&&S.zo.z>1?' (zone '+S.zo.z+')':'')+'. Forfait minimum '+eur(MIN)+' HT. Le prix ferme se fait après la visite et le métré.</small>'}
+  if(S.surf&&pu){var mn=S.type==='allee'?(K.alleeMin||1500):MIN,lo=Math.max(mn,S.surf[0]*pu),hi=Math.max(mn,S.surf[1]*pu*1.1);S.est=eur(lo)+' à '+eur(hi)+' HT';
+    txt='Pour <b>'+e(S.typeL.toLowerCase())+'</b>'+(S.arro===true&&S.type!=='arro'?' + arrosage':'')+(S.prep===true?' + préparation':'')+(S.coco===true?' + filet coco anti-érosion':'')+' sur '+e(S.surfL)+' :<div class="kc-est">'+S.est+'</div><small>Estimation indicative, hors déplacement'+(S.zo&&S.zo.z>1?' (zone '+S.zo.z+')':'')+'. Forfait minimum '+eur(mn)+' HT.'+(S.type==='allee'?' Allée carrossable ; piétonne dès 40 € HT/m².':'')+' Le prix ferme se fait après la visite et le métré.</small>'}
   if(S.surf&&pu&&S.prep===true&&S.arro===true&&S.surf[0]*pu<K.minComplet){S.est=eur(K.minComplet)+' HT (minimum)';}
   else if(!(S.surf&&pu)){S.est='à chiffrer à la visite';txt='Sans la surface, je ne peux pas estimer : c\'est la visite et le métré qui donneront le prix exact. Repères : gazon dès 2,50 € HT/m², talus dès 3,20 €, prairie dès 2,80 €.'}
   if(S.coco==='?')txt+='<br><small>🥥 Si la pente est forte, un filet coco anti-érosion peut être conseillé à la visite (+ 8 € HT/m²).</small>';
