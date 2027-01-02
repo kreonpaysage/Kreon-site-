@@ -1413,7 +1413,7 @@ body:has(#admin:not([hidden])) .kfab,body:has(#quote:not([hidden])) .kfab{displa
 @media (prefers-reduced-motion:reduce){.kc-b.typing i{animation:none}}
 
 
-@media (prefers-color-scheme: dark){
+@media not all{
 html:not(:has(#admin:not([hidden]))){color-scheme:dark;
   --bg:#111613;--surface:#19201b;--fg:#ecefe8;--muted:#a9b3ab;--line:#2c352f;--lime:#1f2a22;--lime-2:#26332a;--green-ink:#9fd07a;--earth-soft:#241f1a;
   --nh-glass:rgba(20,28,23,.62);--nh-edge:rgba(255,255,255,.12)}
@@ -1455,7 +1455,7 @@ html:not(:has(#admin:not([hidden]))) .kc-in{border-color:#2f3932}
 html:not(:has(#admin:not([hidden]))) :is(.kc-chips button,.kc-a){background:transparent;color:#cfe6bb;border-color:#5f8f4a}
 html:not(:has(#admin:not([hidden]))) .kc-f input{background:#0f1411;color:var(--fg);border-color:#3a443d}
 }
-@media (prefers-color-scheme: dark){html:not(:has(#admin:not([hidden]))) :is(.tabs button:not(.on):not(.done),.spdays button:not(.on),.sptimes button:not(.on):not(:disabled),.stabs button:not(.on):not([aria-selected=true]),.opts input:not(:checked)+span,.kseg input:not(:checked)+span,.afilt button:not([aria-pressed=true]),.ab-g div,.artc,.artp,.as,.band.alt,.brands,.card,.cm .pr,.cool,.crow,.cwhy article,.demo,.dirb,.dl,.faq details,.gcard2,.hchips li,.heat,.heat-l li,.ico,.job,.keyfig div,.keys div:nth-child(2),.keys div:nth-child(3),.lc:nth-child(5n+3),.lc:nth-child(5n+4),.mcard,.mixes,.mulch .stack div,.partn article,.pg article,.phead,.pp-fl,.rc,.refer div,.sbtn,.snapbar button,.spanel,.th,.tile,.wc,.why){background-color:var(--surface)!important;color:var(--fg)}html:not(:has(#admin:not([hidden]))) .band.alt,html:not(:has(#admin:not([hidden]))) .why{background:var(--bg)!important}}
+@media not all{html:not(:has(#admin:not([hidden]))) :is(.tabs button:not(.on):not(.done),.spdays button:not(.on),.sptimes button:not(.on):not(:disabled),.stabs button:not(.on):not([aria-selected=true]),.opts input:not(:checked)+span,.kseg input:not(:checked)+span,.afilt button:not([aria-pressed=true]),.ab-g div,.artc,.artp,.as,.band.alt,.brands,.card,.cm .pr,.cool,.crow,.cwhy article,.demo,.dirb,.dl,.faq details,.gcard2,.hchips li,.heat,.heat-l li,.ico,.job,.keyfig div,.keys div:nth-child(2),.keys div:nth-child(3),.lc:nth-child(5n+3),.lc:nth-child(5n+4),.mcard,.mixes,.mulch .stack div,.partn article,.pg article,.phead,.pp-fl,.rc,.refer div,.sbtn,.snapbar button,.spanel,.th,.tile,.wc,.why){background-color:var(--surface)!important;color:var(--fg)}html:not(:has(#admin:not([hidden]))) .band.alt,html:not(:has(#admin:not([hidden]))) .why{background:var(--bg)!important}}
 
 .klaunch{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;margin:8px auto 0;max-width:1180px;padding:10px 16px;border-radius:16px;background:#285B42;color:#fff;font-size:.92rem;text-align:center}
 body[data-page=home] .klaunch{display:none}
@@ -1481,7 +1481,7 @@ body[data-page=home] .klaunch{display:none}
 .kmap-f{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.kmap-a{font-size:1.3rem;font-weight:800;margin-right:auto}
 .atmore{display:flex;align-items:center;gap:8px}
 .atmorel{display:contents}
-@media (prefers-color-scheme: dark){html:not(:has(#admin:not([hidden]))) .nh-guar{background:#1f2a22}html:not(:has(#admin:not([hidden]))) .klaunch{background:#1f4a35}}
+@media not all{html:not(:has(#admin:not([hidden]))) .nh-guar{background:#1f2a22}html:not(:has(#admin:not([hidden]))) .klaunch{background:#1f4a35}}
 .wlbar{position:relative;display:grid;gap:2px;margin:10px 0 14px;padding:12px 14px;border-radius:14px;background:#eef6e8;overflow:hidden}.wlbar span{font-size:.85rem;color:#4b5a4f}.wlbar i{position:absolute;left:0;bottom:0;height:4px;background:#285B42}
 .treso.trtest{outline:2px dashed #e0b44a;outline-offset:-2px}
 .trben{grid-column:1/-1;display:grid;gap:4px;padding:12px 14px;border-radius:14px;background:#f1f3ee}.trben.ok{background:#e4f2df}.trben>b{font-size:1.5rem}.trben small b{font-size:inherit}.trben small{line-height:1.45}
@@ -2021,7 +2021,7 @@ function kPost(col,data,cb){if(!window.KFORM){cb({ok:false});return}
 .mn-g.cur>summary{background:var(--green);color:#fff}
 @media(min-width:1061px){.mn-g>div{position:absolute;top:calc(100% + 10px);left:0;display:grid;min-width:250px;padding:8px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.22)}nav.mainnav .mn-g>div a{padding:10px 12px;border-radius:12px}nav.mainnav .mn-g>div a:hover{background:var(--lime)}}
 @media(max-width:1060px){nav.mainnav.open{max-height:calc(100dvh - 110px);overflow-y:auto}nav.mainnav>a,.mn-g>summary{font-size:1.1rem;padding:11px 12px!important;border-radius:12px}.mn-g>summary{justify-content:space-between;padding-right:18px!important}.mn-g>div{display:grid;margin:0 0 6px 12px;padding-left:8px;border-left:2px solid var(--nh-leaf)}nav.mainnav .mn-g>div a{font-size:1rem;padding:9px 12px}}
-@media(prefers-color-scheme:dark){html:not(:has(#admin:not([hidden]))) .burger i{background:#ecefe8!important}html:not(:has(#admin:not([hidden]))) .mn-g.cur>summary{background:#3f7a57}}
+@media not all{html:not(:has(#admin:not([hidden]))) .burger i{background:#ecefe8!important}html:not(:has(#admin:not([hidden]))) .mn-g.cur>summary{background:#3f7a57}}
 #prestations[hidden]{display:none}#prestations .pr-i{color:var(--muted);font-size:1.05rem;max-width:36em}
 .pr-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
 .pr-c{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--bg);border:1px solid var(--line);scroll-margin-top:100px}
@@ -2045,6 +2045,28 @@ body[data-leaf] main.wrap .sec,body[data-page=faq] main.wrap .sec{padding-bottom
 .phead[data-p]{padding-block:30px 24px!important}
 #prestations,.nh-sec.kx-hub,.kx-next.full{margin-inline:0!important}header .brand{flex:none}@media(min-width:1061px) and (max-width:1240px){nav.mainnav>a[data-p=home]{display:none}nav.mainnav a,.mn-g>summary{padding-inline:7px!important}}
 @media(min-width:1061px){nav.mainnav{font-size:.82rem!important}.mn-g:nth-last-of-type(-n+2)>div{left:auto;right:0}}
+</style>
+<style id="v14css">
+#nhome .nh-prob{background:#cfe5bb}#nhome .nh-prob .nh-head p{color:#3c4d40}
+#nhome .nh-sec[aria-labelledby=nh-proc]{background:#fffdf8}#nhome .nh-sec[aria-labelledby=nh-proc] .nh-steps li{background:#f1eee4}
+#nhome .nh-sec[aria-labelledby=nh-why]{background:#1f4a35}#nhome .nh-sec[aria-labelledby=nh-why] .nh-head h2{color:#fff}#nhome .nh-sec[aria-labelledby=nh-why] .nh-head h2 b,#nhome .nh-sec[aria-labelledby=nh-why] .nh-link{color:#b9e08f}
+#nhome .nh-sec[aria-labelledby=nh-why] .nh-tile:not(.photo){background:#fffdf8}#nhome .nh-sec[aria-labelledby=nh-why] .nh-tile.dark{background:#87B559}#nhome .nh-sec[aria-labelledby=nh-why] .nh-tile.dark :is(h3,p){color:#14271c}#nhome .nh-sec[aria-labelledby=nh-why] .nh-guar{background:#e3f0d6}
+#nhome .nh-feed{background:#f6dfa6}#nhome .nh-feed .nh-head p,#nhome .nh-feed small{color:#5a4a22}#nhome .nh-feed .nh-head h2 b{color:#7a5300}
+#nhome .nh-end h2 b{color:#b9e08f}
+/* rubriques et pages : une couleur par carte */
+.kx-hub,#prestations{background:transparent;padding:0}
+.kx-tiles a{border-color:transparent}.kx-tiles span{color:#3c4d40}.kx-tiles i{border-color:#285B42}
+.kx-tiles a:nth-child(4n+1){background:#cfe5bb}.kx-tiles a:nth-child(4n+2){background:#fffdf8}.kx-tiles a:nth-child(4n+3){background:#f6dfa6}.kx-tiles a:nth-child(4n+4){background:#dbe8e4}
+#prestations .pr-i{padding-inline:6px}.pr-c{border:0}
+#presta-hydro{background:#cfe5bb}#presta-allee{background:#f6dfa6}#presta-arrosage{background:#d5e6ea}#presta-terrain{background:#fffdf8}
+.pr-t>p,.pr-t li{color:#2f3b33}.pr-t li::before{color:#285B42}
+body[data-leaf] main.wrap .sec,body[data-page=faq] #faq{background:#fffdf8;border-radius:32px;padding:clamp(22px,4vw,40px)!important;margin-block:14px}
+body[data-leaf] main.wrap,body[data-page=faq] .wrap[data-pg=faq]{padding-inline:0}
+.kx-next a:first-child{background:#fffdf8;border-color:transparent}.kx-next a:last-child{background:#cfe5bb;border-color:transparent}.kx-next small{color:#3c4d40}
+#hydro,#contrat,#techniques,#canicule,#conseils,#pro,#lotisseurs,#faqpro,#recrutement{background:#fffdf8}
+.fsoc{flex-wrap:wrap!important}.tcbar.hy>.tr{border:0!important;padding:0!important;border-radius:3px!important}
+#hydro,#pro,#pourqui,#gazons,#parrainage{margin:14px 0!important;border-radius:28px;padding-inline:clamp(16px,3.5vw,44px)!important}
+@media(max-width:480px){.tcbar{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
@@ -7009,7 +7031,7 @@ document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.targe
 </script>
 <script>
 
-(function(){var mq=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)');if(!mq)return;
+(function(){var mq=window.matchMedia&&matchMedia('not all');if(!mq)return;
 function rgb(c){var m=String(c).match(/[\d.]+/g);if(!m||m.length<3)return null;var a=m.length>3?+m[3]:1;return a<.5?null:[+m[0],+m[1],+m[2]]}
 function L(c){return (0.299*c[0]+0.587*c[1]+0.114*c[2])/255}
 function bgOf(e){while(e&&e.nodeType===1){var c=rgb(getComputedStyle(e).backgroundColor);if(c)return c;e=e.parentElement}return [17,22,19]}
